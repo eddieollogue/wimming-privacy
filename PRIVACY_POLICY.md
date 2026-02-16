@@ -101,7 +101,7 @@ Apple HealthKit을 통해 수집된 건강 데이터는 광고, 데이터 마이
 
 개인정보 처리에 관한 문의사항이 있으시면 아래로 연락해 주세요:
 
-- **이메일:** eddieollogue@gmail.com
+- **이메일:** to.gyeol@gmail.com
 - **GitHub:** [github.com/eddieollogue](https://github.com/eddieollogue)
 
 ---
@@ -157,5 +157,5 @@ Health data collected through Apple HealthKit is never used for advertising, dat
 The app does not intentionally collect personal information from children under 14.
 
 ## Contact
-- **Email:** eddieollogue@gmail.com
+- **Email:** to.gyeol@gmail.com
 - **GitHub:** [github.com/eddieollogue](https://github.com/eddieollogue)
