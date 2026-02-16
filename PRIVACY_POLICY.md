@@ -1,7 +1,7 @@
 # Wimming 개인정보처리방침
 
-**시행일:** 2025년 2월 17일
-**최종 수정일:** 2025년 2월 17일
+**시행일:** 2026년 2월 17일
+**최종 수정일:** 2026년 2월 17일
 
 Wimming(이하 "앱")은 사용자의 개인정보를 소중히 여기며, 관련 법령에 따라 개인정보를 보호하고 있습니다. 본 개인정보처리방침은 앱이 수집하는 정보, 사용 목적, 보호 방법에 대해 설명합니다.
 
@@ -108,8 +108,8 @@ Apple HealthKit을 통해 수집된 건강 데이터는 광고, 데이터 마이
 
 # Wimming Privacy Policy
 
-**Effective Date:** February 17, 2025
-**Last Updated:** February 17, 2025
+**Effective Date:** February 17, 2026
+**Last Updated:** February 17, 2026
 
 ## Information We Collect
 
